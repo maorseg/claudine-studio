@@ -12,6 +12,22 @@
 
 <style>
 
+.floating-social a {
+    border: 2px solid #d4af37;
+}
+
+@media (max-width: 768px) {
+    .floating-social {
+        left: 10px;
+    }
+
+    .floating-social a {
+        width: 48px;
+        height: 48px;
+        font-size: 12px;
+    }
+}
+
 :root{
 --gold:#c6a76a;
 --dark:#262626;
@@ -261,21 +277,49 @@ padding:30px;
 text-align:center;
 }
 
-.whatsapp{
-position:fixed;
-left:20px;
-bottom:20px;
-width:65px;
-height:65px;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#25D366;
-color:white;
-font-size:32px;
-border-radius:50%;
-text-decoration:none;
-box-shadow:0 5px 20px rgba(0,0,0,.3);
+/* Floating Social Buttons */
+.floating-social {
+    position: fixed;
+    left: 8px;
+    top: 45%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+}
+
+.floating-social a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.floating-social a:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.1);
+}
+
+.floating-social a {
+    color: #c6a76a;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(212,175,55,0.4);
 }
 
 @media(max-width:768px){
@@ -300,6 +344,8 @@ grid-template-columns:1fr;
 <meta property="og:description" content="לק ג'ל, מבנה אנטומי ובניית ציפורניים בהוד השרון">
 <meta property="og:image" content="https://yourdomain.com/cover.jpg">
 <meta property="og:type" content="website">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <body>
 
@@ -656,4 +702,24 @@ Instagram:
 </a>
 
 </body>
+<!-- Floating Social Buttons -->
+<div class="floating-social">
+    <a href="https://wa.me/972528367736" target="_blank" class="whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://facebook.com/profile.php?id=61597016140529&locale=he_IL" target="_blank" class="facebook">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://instagram.com/cs.nailsalon/" target="_blank" class="instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+ <a href="https://waze.com/ul?q=%D7%94%D7%A6%D7%A0%D7%97%D7%A0%D7%99%D7%9D%205" target="_blank" class="waze">
+    <i class="fas fa-location-arrow"></i>
+</a>
+    </body>
+</div>
+
 </html>
