@@ -51,6 +51,10 @@ box-shadow:0 2px 15px rgba(0,0,0,.06);
 z-index:1000;
 }
 
+body{
+padding-top:90px;
+}
+
 nav{
 display:flex;
 justify-content:space-between;
@@ -59,9 +63,26 @@ padding:18px 0;
 }
 
 .logo{
-font-size:28px;
-font-weight:700;
-color:var(--gold);
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:28px;
+    font-weight:700;
+    color:var(--gold);
+    text-decoration:none;
+    white-space:nowrap;
+}
+
+.logo:hover,
+.logo:visited{
+    color:var(--gold);
+    text-decoration:none;
+}
+
+.logo img{
+    width:52px;
+    height:52px;
+    object-fit:contain;
 }
 
 .menu{
@@ -122,7 +143,7 @@ transform:translateY(-3px);
 }
 
 section{
-padding:100px 0;
+padding:60px 0;
 }
 
 .section-title{
@@ -145,7 +166,7 @@ align-items:center;
 }
 
 .about-grid img{
-width:100%;
+width:80%;
 border-radius:20px;
 }
 
@@ -275,6 +296,10 @@ grid-template-columns:1fr;
 
 </style>
 </head>
+<meta property="og:title" content="Claudine Studio">
+<meta property="og:description" content="לק ג'ל, מבנה אנטומי ובניית ציפורניים בהוד השרון">
+<meta property="og:image" content="https://yourdomain.com/cover.jpg">
+<meta property="og:type" content="website">
 
 <body>
 
@@ -284,7 +309,10 @@ grid-template-columns:1fr;
 
 <nav>
 
-<div class="logo">Claudine Studio</div>
+<a href="index.html" class="logo">
+    <img src="https://wedolp.com/wp-content/uploads/elementor/thumbs/logo_url_insta_trans-rm4t4s6qiy32wvgb7bejcwqt3ta3ssj0fk5s1szojm.png" alt="Claudine Studio">
+    Claudine Studio
+</a>
 
 <div class="menu">
 <a href="#about">אודות</a>
@@ -332,7 +360,7 @@ grid-template-columns:1fr;
 
 <div class="about-grid">
 
-<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
+<img src="https://scontent.ftlv5-1.fna.fbcdn.net/v/t39.30808-6/935989809_122104537185567204_787833632573159488_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PkeZgT21LAQQ7kNvwGmNS5K&_nc_oc=AdrGMSASkT_zCkHzjb-pv8UYcfPk8uxgs_mcYlFXImF8qzco_k07sA14WJM2bHdjbXFYpoUKmVarl4jZezcH6Fm5&_nc_zt=23&_nc_ht=scontent.ftlv5-1.fna&_nc_gid=iM8OQP_PP6gI8cooNtsCgQ&_nc_ss=7b3a8&oh=00_AQXRvxHyoTCVWicTdvl6gBw0EQGf0-7_1wyEX_c-Sy4dBw&oe=6B1B08EE">
 
 <div>
 
@@ -399,26 +427,25 @@ grid-template-columns:1fr;
 
 <div class="gallery">
 
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639122758080241069_50d5ed98-4fb4-4232-b24b-15da8600d90a_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639280349896969156_e1c48f0b-2efe-4ebb-97b1-2ab3e442af6b_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639122758160398648_c6294e80-fa79-4f1a-8c20-183e2ea011bb_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639273385961695819_7d1d348b-ef3e-4270-98ad-f837ac302fcb_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639215142671080789_0ae1c5d3-eddd-4ef6-b0f7-898c3f77e93c_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639215142671080789_0ae1c5d3-eddd-4ef6-b0f7-898c3f77e93c_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639129764271403347_8f5904c4-4411-474c-a04e-07cd18ff70f8_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639129764271403347_8f5904c4-4411-474c-a04e-07cd18ff70f8_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639280350245716579_ba001095-f448-4770-b33f-5357e4a4bdef_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639280350245716579_ba001095-f448-4770-b33f-5357e4a4bdef_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639139417021274117_15f7f3ba-4276-4018-b9d6-ceaf42a9b620_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639139417021274117_15f7f3ba-4276-4018-b9d6-ceaf42a9b620_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639122760458081676_9fedf869-30e0-4d91-95c8-8979de1e4584_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639122760458081676_9fedf869-30e0-4d91-95c8-8979de1e4584_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639225257211987570_27378eb6-6a88-41bb-978e-4e2685969703_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639225257211987570_27378eb6-6a88-41bb-978e-4e2685969703_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639256342643587323_80286fc7-d136-4b8d-af89-db41057d66f3_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639312861637328130_588a4ff1-518b-483f-807c-9b2422dc743a_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639312862852179976_3d53d51d-1745-4296-8684-7216b75e43e8_galleryimage.jpeg">
-<img src="https://calmarkstorage.blob.core.windows.net/images/1639312863210149073_65555496-635e-4aa1-934a-53882d997ade_galleryimage.jpeg">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639122758080241069_50d5ed98-4fb4-4232-b24b-15da8600d90a_galleryimage.jpeg" alt=ב"מניקור מבנה אנטומי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639280349896969156_e1c48f0b-2efe-4ebb-97b1-2ab3e442af6b_galleryimage.jpeg" alt="לבן של כלה">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639122758160398648_c6294e80-fa79-4f1a-8c20-183e2ea011bb_galleryimage.jpeg" alt="מניקור מבנה אנטומי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639273385961695819_7d1d348b-ef3e-4270-98ad-f837ac302fcb_galleryimage.jpeg" alt="מילוי בטיפסים הפוכים">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639215142671080789_0ae1c5d3-eddd-4ef6-b0f7-898c3f77e93c_galleryimage.jpeg" alt="מניקור מבנה אנטומי וקישוט תלת מימד">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639122760390893423_f9a67c48-18fb-4283-869a-411f5ebddc29_galleryimage.jpeg" alt="מניקור מבנה אנטומי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639129764271403347_8f5904c4-4411-474c-a04e-07cd18ff70f8_galleryimage.jpeg" alt="בניה בטיפסים הפוכים בג׳ל">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639215142359984351_9be8eef1-8d58-414a-9312-078b59754416_galleryimage.jpeg" alt="מבנה אנטומי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639139417021274117_15f7f3ba-4276-4018-b9d6-ceaf42a9b620_galleryimage.jpeg" alt="מבנה אנטומי בציפורניים קצרות">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639165575207177805_69e719f2-44b9-41e6-8a49-4b44804cb757_galleryimage.jpeg" alt="מניקור ולק ג׳ל">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639122760458081676_9fedf869-30e0-4d91-95c8-8979de1e4584_galleryimage.jpeg" alt="מבנה אנטומי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639198431516399745_464d5143-b593-4aa4-975d-12681cd3e275_galleryimage.jpeg" alt="שיקום במבנה אנטומי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639225257211987570_27378eb6-6a88-41bb-978e-4e2685969703_galleryimage.jpeg" alt="מבנה אנטומי וקישוט עדין">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639256341627329211_edbeff85-e83c-4b66-8863-40929fe0b8c7_galleryimage.jpeg" alt="בניה בטיפסים הפוכים באקריל">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639256342643587323_80286fc7-d136-4b8d-af89-db41057d66f3_galleryimage.jpeg" alt="טיפסים הפוכים בג׳ל">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639312861637328130_588a4ff1-518b-483f-807c-9b2422dc743a_galleryimage.jpeg" alt="מבנה אדריכלי">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639312862852179976_3d53d51d-1745-4296-8684-7216b75e43e8_galleryimage.jpeg" alt="בניה בטיפסים הפוכים">
+<img src="https://calmarkstorage.blob.core.windows.net/images/1639312863210149073_65555496-635e-4aa1-934a-53882d997ade_galleryimage.jpeg" alt="מבנה אנטומי">
+
 </div>
 
 </div>
@@ -432,8 +459,10 @@ grid-template-columns:1fr;
 <h2 class="section-title">הסטודיו שלי</h2>
 
 <p>
- ממוקם בלב שכונה כפרית בהוד השרון ומוקף בשקט ,שלווה ונוף ירוק ופסטורלי
-אני גם מקבלת בסטודיו בביתי לאחר שעות העבודה הרגילות
+אני מקבלת בסטודיו האישי בביתי.
+בקרוב יפתח סטודיו גדול ומרווח הממוקם בלב שכונה כפרית בהוד השרון
+ומוקף בשקט ,שלווה ונוף ירוק ופסטורלי 
+
 </p>
 
 <div class="features">
@@ -467,6 +496,7 @@ grid-template-columns:1fr;
 10/09/2026 20:47
 </p>
 <p>
+</p>
 </div>
 
 <div class="review">
@@ -474,10 +504,12 @@ grid-template-columns:1fr;
 <p>
 Billi C.
 13/10/2026 13:15
+</p>
 <p>
 Claudine not only does INCREDIBLE nails, but she also is an absolute pleasure to hangout with. 
 Whatever nails I decide I want, she executes it exactly how I imagined. Shes amazing! Highly recommend ❤️
 </p>
+
 </div>
 
 <div class="review">
@@ -494,7 +526,7 @@ Whatever nails I decide I want, she executes it exactly how I imagined. Shes ama
 יעל ד.
 26/08/2026 23:00
 </p>
-</p>
+
 תודה קלודין על פדיקור נעים ואיכותי. התוצאה נהדרת, אני מאוד מרוצה 🌷
 </div>
 
@@ -523,7 +555,8 @@ Whatever nails I decide I want, she executes it exactly how I imagined. Shes ama
 </p>
 <p>
 קלודין מדהימה, נעימה ומדוייקת. 
-העבודה שלה היא פשוט שלמות! איזה מזלצענק נפל בחלקי שהיא הייתה זמינה במועד שרציתי!    
+העבודה שלה היא פשוט שלמות! איזה מזלצענק נפל בחלקי שהיא הייתה זמינה במועד שרציתי!
+</p>   
 </div>
 
 <div class="review">
@@ -581,8 +614,6 @@ Hila Aizenberg
 
 <h2>יצירת קשר</h2>
 
-<p>הוד השרון, ישראל</p>
-
 <p>
 טלפון:
 <a href="tel:+972528367736">052-8367736</a>
@@ -596,6 +627,16 @@ Instagram:
 <a class="לקביעת תור" href="https://calmark.co.il/p/FIZxi">
 לקביעת תור
 </a>
+<div class="location-section">
+    <h3>הגעה לסטודיו</h3>
+    <p>הרצפלד 18, הוד השרון</p>
+
+    <a href="https://waze.com/ul?q=הרצפלד%2018%20הוד%20השרון&navigate=yes"
+       target="_blank"
+       class="waze-btn">
+       🧭 ניווט עם Waze
+    </a>
+</div>
 
 </div>
 
