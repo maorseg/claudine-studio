@@ -336,43 +336,6 @@ display:none;
 grid-template-columns:1fr;
 }
 
-/* הצגת סרגל הניווט וקיבועו בראש המסך גם במובייל */
-header, nav {
-  display: flex !important;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background-color: #ffffff; /* שנה לצבע הרקע של התפריט שלך אם אינו לבן */
-  width: 100%;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-}
-
-/* התאמה למסכי מובייל (גלילה אופקית חלקה של הלינקים) */
-@media (max-width: 768px) {
-  nav ul, .nav-links {
-    display: flex !important;
-    flex-direction: row !important;
-    overflow-x: auto;
-    white-space: nowrap;
-    gap: 16px;
-    padding: 10px 16px;
-    width: 100%;
-    -webkit-overflow-scrolling: touch; /* גלילה חלקה באייפון */
-    scrollbar-width: none; /* הסתרת פס גלילה בפיירפוקס */
-  }
-
-  /* הסתרת פס גלילה מכוער בכרום ובספארי */
-  nav ul::-webkit-scrollbar, .nav-links::-webkit-scrollbar {
-    display: none;
-  }
-
-  nav a {
-    font-size: 15px;
-    padding: 4px 6px;
-  }
-}
-
-
 }
 
 </style>
